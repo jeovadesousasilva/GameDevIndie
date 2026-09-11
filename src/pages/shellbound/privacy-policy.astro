@@ -1,0 +1,271 @@
+---
+import { withBase } from '../../utils/paths';
+
+const siteUrl = 'https://midnighttoronto.com.br';
+const pagePath = 'shellbound/privacy-policy/';
+const canonicalUrl = `${siteUrl}${withBase(pagePath)}`;
+const faviconHref = withBase('favicon.png');
+const studioAsset = withBase('midnight-toronto/assets');
+const logoSrc = `${studioAsset}/images/logobackground.png`;
+const shellboundIcon = `${studioAsset}/images/Game04img01-480.webp`;
+const updatedAt = '10 de setembro de 2026';
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Política de Privacidade | Shellbound</title>
+		<meta
+			name="description"
+			content="Política de Privacidade do game mobile Shellbound, da Midnight Toronto."
+		/>
+		<meta name="author" content="Jeova de Sousa" />
+		<meta name="robots" content="noindex, nofollow, noarchive" />
+		<meta name="googlebot" content="noindex, nofollow, noarchive" />
+		<link rel="canonical" href={canonicalUrl} />
+		<meta property="og:type" content="article" />
+		<meta property="og:locale" content="pt_BR" />
+		<meta property="og:url" content={canonicalUrl} />
+		<meta property="og:title" content="Política de Privacidade | Shellbound" />
+		<meta
+			property="og:description"
+			content="Como Shellbound pode coletar, usar e proteger dados relacionados ao jogo."
+		/>
+		<meta property="og:image" content={`${siteUrl}${withBase('midnight-toronto/assets/images/logobackground.png')}`} />
+		<link rel="stylesheet" href={withBase('midnight-toronto/assets/css/style.css')} />
+		<link rel="icon" type="image/png" href={faviconHref} />
+	</head>
+	<body class="privacy-body">
+		<div class="page-shell privacy-shell">
+			<header class="header">
+				<div class="container header-content">
+					<a href={withBase()} class="logo" aria-label="Midnight Toronto">
+						<img src={logoSrc} alt="Midnight Toronto" class="logo-img" />
+						<div class="logo-copy">
+							<span class="logo-name">Midnight Toronto</span>
+							<span class="logo-tag">Política de Privacidade</span>
+						</div>
+					</a>
+
+					<button
+						class="mobile-menu-toggle"
+						aria-label="Menu"
+						aria-expanded="false"
+						aria-controls="studio-nav"
+						data-label-open="Menu"
+						data-label-close="Fechar"
+					>
+						<span aria-hidden="true">Menu</span>
+					</button>
+
+					<nav class="nav" id="studio-nav">
+						<ul class="nav-list">
+							<li><a href={withBase()} class="nav-link">Início</a></li>
+							<li><a href={withBase('#projects')} class="nav-link">Projetos</a></li>
+							<li><a href={withBase('#contact')} class="nav-link">Contato</a></li>
+						</ul>
+					</nav>
+				</div>
+			</header>
+
+			<main class="privacy-main">
+				<section class="privacy-hero">
+					<div class="container privacy-hero-grid">
+						<div class="privacy-hero-copy">
+							<p class="eyebrow">Shellbound</p>
+							<h1 class="privacy-title">Política de Privacidade</h1>
+							<p class="privacy-summary">
+								Esta política explica como dados relacionados ao uso de Shellbound podem ser
+								coletados, usados, compartilhados e protegidos.
+							</p>
+							<p class="privacy-updated">Última atualização: {updatedAt}</p>
+						</div>
+						<div class="privacy-mark" aria-hidden="true">
+							<img src={shellboundIcon} alt="" />
+						</div>
+					</div>
+				</section>
+
+				<article class="container privacy-document" aria-labelledby="privacy-policy-title">
+					<div class="privacy-note">
+						<strong id="privacy-policy-title">Resumo</strong>
+						<p>
+							Shellbound é um game mobile da Midnight Toronto. A versão final do app deve
+							manter esta política alinhada aos recursos, permissões, SDKs e serviços de
+							terceiros realmente usados no jogo.
+						</p>
+					</div>
+
+					<section>
+						<h2>1. Quem somos</h2>
+						<p>
+							Shellbound é desenvolvido e publicado pela Midnight Toronto, projeto de Jeova de
+							Sousa. Nesta política, "Shellbound", "nós" ou "nosso" se referem ao jogo e ao
+							responsável por sua publicação.
+						</p>
+					</section>
+
+					<section>
+						<h2>2. Quais dados podemos coletar</h2>
+						<p>
+							O jogo não precisa, por padrão, de cadastro com nome, e-mail, telefone, contatos,
+							fotos, câmera, microfone, SMS ou localização precisa para funcionar.
+						</p>
+						<p>
+							Dependendo da versão publicada e dos serviços ativados, podemos processar dados
+							técnicos e de uso, como modelo do dispositivo, sistema operacional, idioma,
+							região aproximada, versão do app, identificadores técnicos, relatórios de erro,
+							tempo de sessão, progresso, preferências e eventos de gameplay.
+						</p>
+						<p>
+							Se Shellbound exibir anúncios, usar analytics, registrar falhas ou oferecer
+							compras no app, os provedores responsáveis por esses recursos também poderão
+							processar dados necessários para entregar, medir, proteger e melhorar esses
+							serviços.
+						</p>
+					</section>
+
+					<section>
+						<h2>3. Como usamos os dados</h2>
+						<ul>
+							<li>operar o jogo e manter recursos essenciais funcionando;</li>
+							<li>salvar preferências, progresso local e configurações quando aplicável;</li>
+							<li>identificar erros, falhas, desempenho ruim e problemas de compatibilidade;</li>
+							<li>entender, de forma agregada, como o jogo é usado para melhorar balanceamento e experiência;</li>
+							<li>proteger o jogo contra abuso, fraude, uso indevido ou problemas de segurança;</li>
+							<li>cumprir obrigações legais, solicitações válidas de autoridades e regras das lojas de aplicativos.</li>
+						</ul>
+					</section>
+
+					<section>
+						<h2>4. Anúncios, analytics e serviços de terceiros</h2>
+						<p>
+							Shellbound pode usar serviços de terceiros, como loja de aplicativos, mecanismos
+							de anúncios, analytics, diagnóstico de falhas, hospedagem e ferramentas de
+							segurança. Esses serviços podem coletar ou receber dados técnicos conforme suas
+							próprias políticas.
+						</p>
+						<p>
+							Compras, assinaturas, reembolsos e métodos de pagamento são processados pela loja
+							de aplicativos. Não recebemos dados completos de cartão ou informações bancárias
+							do jogador.
+						</p>
+						<p>
+							Não vendemos dados pessoais. Também não usamos dados pessoais sensíveis para
+							finalidades incompatíveis com o funcionamento esperado do jogo.
+						</p>
+					</section>
+
+					<section>
+						<h2>5. Compartilhamento de dados</h2>
+						<p>
+							Podemos compartilhar dados somente quando necessário para operar Shellbound,
+							prestar suporte, cumprir obrigações legais, proteger direitos e segurança, ou
+							trabalhar com provedores que nos ajudam a disponibilizar o jogo.
+						</p>
+						<p>
+							Esses provedores devem usar os dados apenas para os serviços contratados ou para
+							suas próprias responsabilidades legais e de segurança.
+						</p>
+					</section>
+
+					<section>
+						<h2>6. Crianças e adolescentes</h2>
+						<p>
+							Shellbound não é direcionado intencionalmente a crianças menores de 13 anos. Se a
+							versão final do jogo for classificada ou distribuída para públicos infantis, esta
+							política deverá ser revisada para refletir as exigências aplicáveis.
+						</p>
+						<p>
+							Se um responsável acreditar que dados de uma criança foram coletados de forma
+							indevida, poderá entrar em contato para solicitar análise e remoção quando
+							aplicável.
+						</p>
+					</section>
+
+					<section>
+						<h2>7. Segurança e retenção</h2>
+						<p>
+							Adotamos medidas razoáveis para proteger dados contra acesso não autorizado, perda,
+							uso indevido ou alteração. Nenhum sistema é totalmente imune a riscos, mas buscamos
+							limitar a coleta ao necessário e manter os dados apenas pelo tempo compatível com
+							as finalidades descritas nesta política.
+						</p>
+					</section>
+
+					<section>
+						<h2>8. Seus direitos</h2>
+						<p>
+							Dependendo da sua localização, você pode ter direitos de acesso, correção,
+							exclusão, portabilidade, oposição ao tratamento, retirada de consentimento e
+							informações sobre compartilhamento de dados.
+						</p>
+						<p>
+							Quando um dado estiver associado apenas ao dispositivo ou à loja de aplicativos,
+							talvez seja necessário informar detalhes suficientes para localizar a solicitação
+							sem comprometer a segurança de outras pessoas.
+						</p>
+					</section>
+
+					<section>
+						<h2>9. Transferências internacionais</h2>
+						<p>
+							Serviços usados para disponibilizar Shellbound podem operar em diferentes países.
+							Quando isso ocorrer, os dados poderão ser processados fora do país do jogador,
+							sempre conforme as medidas e bases aplicáveis ao serviço utilizado.
+						</p>
+					</section>
+
+					<section>
+						<h2>10. Alterações nesta política</h2>
+						<p>
+							Podemos atualizar esta política para refletir mudanças no jogo, em serviços de
+							terceiros, em requisitos legais ou nas regras das lojas de aplicativos. A data de
+							atualização no topo da página indicará a versão mais recente.
+						</p>
+					</section>
+
+					<section>
+						<h2>11. Contato</h2>
+						<p>
+							Para dúvidas, solicitações de privacidade ou pedidos relacionados a dados de
+							Shellbound, use os canais oficiais da Midnight Toronto:
+						</p>
+						<ul>
+							<li>
+								Site:
+								<a href={withBase()}>midnighttoronto.com.br</a>
+							</li>
+							<li>
+								Instagram:
+								<a href="https://www.instagram.com/midnight_toronto" target="_blank" rel="noreferrer">
+									@midnight_toronto
+								</a>
+							</li>
+							<li>
+								Google Play:
+								<a href="https://play.google.com/store/apps/dev?id=8606518036992652230" target="_blank" rel="noreferrer">
+									Midnight Toronto na Google Play
+								</a>
+							</li>
+						</ul>
+					</section>
+				</article>
+			</main>
+
+			<footer class="footer privacy-footer">
+				<div class="container footer-content">
+					<p>Midnight Toronto &copy; 2026</p>
+					<div class="footer-links">
+						<a href={withBase()}>Início</a>
+						<a href={withBase('#contact')}>Contato</a>
+					</div>
+				</div>
+			</footer>
+		</div>
+
+		<script src={withBase('midnight-toronto/assets/js/main.js')}></script>
+	</body>
+</html>
